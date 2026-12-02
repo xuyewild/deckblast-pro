@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="用 DeckBlast Pro 在浏览器中制作有动态光影、数据图表与演讲备注的演示，一键导出单文件网页或 16:9 PDF。">
+<title>DeckBlast Pro · 电影级动态演示工作台</title>
+<link rel="stylesheet" href="assets/landing.css">
+<script defer src="assets/themes.js"></script>
+<script defer src="assets/landing.js"></script>
+</head>
+<body>
+<header class="bar">
+  <a href="index.html" class="wordmark" aria-label="DeckBlast Pro 首页"><span class="mark" aria-hidden="true">◢</span>DeckBlast <b>Pro</b></a>
+  <nav aria-label="页面导航"><a href="#themes">舞台主题</a><a href="#pricing">选购</a><a href="#faq">FAQ</a></nav>
+  <a class="top-action" href="studio.html?demo=1">在线试玩 <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>你的下一场演示，<br>自带<span>发布会现场</span>。</h1>
+      <div class="hero-action">
+        <p>把数据、图片与讲稿放进工作台。导出一个 HTML 文件，即可离线全屏放映，还能打印成 16:9 PDF。</p>
+        <a class="action" href="studio.html?demo=1">打开工作台 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="hero-stage">
+      <div class="stage-top"><span><i></i> 主题试映</span><a id="open-demo" href="demos/apple-obsidian.html">独立放映 ↗</a></div>
+      <div class="stage-frame"><iframe id="hero-preview" src="demos/apple-obsidian.html#preview" title="可操作的 Obsidian 动态封面试映" loading="eager"></iframe></div>
+      <div class="stage-bottom" id="theme-tabs" aria-label="切换试映主题">
+        <button type="button" data-theme="apple-obsidian" aria-pressed="true">Obsidian</button>
+        <button type="button" data-theme="cyber-hud" aria-pressed="false">Cyber HUD</button>
+        <button type="button" data-theme="cinema-bp" aria-pressed="false">Cinema BP</button>
+        <button type="button" data-theme="swiss-kinetic" aria-pressed="false">Swiss Kinetic</button>
+        <button type="button" data-theme="gala-2026" aria-pressed="false">Gala 2026</button>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="themes">
+    <header class="section-head"><h2>五套主题，五种舞台。</h2><p>点击任一主题，查看七页完整动态演示。</p></header>
+    <div class="gallery">
+      <a href="demos/apple-obsidian.html"><canvas width="620" height="310" data-paint="apple-obsidian"></canvas><div><strong>Obsidian</strong><small>黑金液态光影</small></div><span aria-hidden="true">↗</span></a>
+      <a href="demos/cyber-hud.html"><canvas width="620" height="310" data-paint="cyber-hud"></canvas><div><strong>Cyber HUD</strong><small>霓虹 3D 数据大屏</small></div><span aria-hidden="true">↗</span></a>
+      <a href="demos/cinema-bp.html"><canvas width="620" height="310" data-paint="cinema-bp"></canvas><div><strong>Cinema BP</strong><small>电影宽银幕融资路演</small></div><span aria-hidden="true">↗</span></a>
+      <a href="demos/swiss-kinetic.html"><canvas width="620" height="310" data-paint="swiss-kinetic"></canvas><div><strong>Swiss Kinetic</strong><small>瑞士撞色动效排版</small></div><span aria-hidden="true">↗</span></a>
+      <a href="demos/gala-2026.html"><canvas width="620" height="310" data-paint="gala-2026"></canvas><div><strong>Gala 2026</strong><small>年终盛典鎏金</small></div><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="section use-cases">
+    <header class="section-head"><h2>今晚就能做出初稿。</h2><p>每套业务预设自带封面、指标、图表、对比、路线图、配图和收尾页。</p></header>
+    <div class="case-list">
+      <a href="studio.html?demo=1&amp;preset=annual"><strong>年终述职与年会</strong><span>年度成果、关键战役、荣誉与下一年目标</span><b aria-hidden="true">↗</b></a>
+      <a href="studio.html?demo=1&amp;preset=fundraising"><strong>创业融资路演</strong><span>增长曲线、商业机会与融资后计划</span><b aria-hidden="true">↗</b></a>
+      <a href="studio.html?demo=1&amp;preset=launch"><strong>品牌与产品发布</strong><span>新品亮相、产品参数、卖点与预约入口</span><b aria-hidden="true">↗</b></a>
+      <a href="studio.html?demo=1&amp;preset=agency"><strong>商务提案与报价</strong><span>客户目标、交付节奏、服务范围与报价</span><b aria-hidden="true">↗</b></a>
+    </div>
+  </section>
+  <section class="section" id="pricing">
+    <header class="section-head"><h2>选你的交付方式。</h2></header>
+    <div class="pricing">
+      <article><h3>自用全家桶</h3><p class="price">¥69</p><ul><li>五套主题与四套业务预设</li><li>双击打开本地工作台，无水印导出</li><li>单文件 HTML、JSON 草稿与 PDF</li></ul><a class="action" href="[[替换为DeckBlast收款链接-标准版]]">购买全家桶 ↗</a></article>
+      <article><h3>年终汇报代美化</h3><p class="price">¥299</p><ul><li>根据现有资料整理汇报层次</li><li>镜头节奏、图表与配色美化</li><li>交付动态 HTML 与 16:9 PDF</li></ul><a class="outline" href="[[替换为DeckBlast收款链接-代美化]]">预约代美化 ↗</a></article>
+      <article><h3>融资 BP 电影级高定</h3><p class="price">¥1,500 <small>起</small></p><ul><li>沟通融资阶段、听众与会议场景</li><li>定制叙事节奏与舞台视觉</li><li>按页数与素材需求确认报价</li></ul><a class="outline" href="[[替换为DeckBlast咨询链接-高定]]">咨询融资高定 ↗</a></article>
+    </div>
+    <p id="sales-status" class="sales-status" role="status" hidden>此套餐的交易入口待配置。你仍可打开工作台在线试玩。</p>
+  </section>
+  <section class="section faq" id="faq">
+    <header class="section-head"><h2>常见问题</h2></header>
+    <div>
+      <details><summary>需要安装 PowerPoint、插件或字体吗？</summary><p>用现代桌面浏览器双击 studio.html 即可编辑。工作台与导出的演示可离线运行，主题使用本机字体。</p></details>
+      <details><summary>怎么发一个链接给投资人或老板？</summary><p>把导出的 deck.html 上传到支持静态 HTML 的托管服务，把生成的地址发给对方。也可以直接发送文件，接收者用浏览器打开。</p></details>
+      <details><summary>演讲时怎样翻页、全屏、看备注？</summary><p>方向键、空格、滚轮、翻页按钮和手机横滑都能翻页。放映页按 F 全屏、按 N 打开备注与计时器。测试投屏后再开始演讲。</p></details>
+      <details><summary>如何得到 PDF，试玩版有哪些限制？</summary><p>工作台点击「打印 PDF」，在打印对话框中选择另存为 PDF。试玩版导出带水印，发货包中的本地工作台可导出无水印文件。</p></details>
+    </div>
+  </section>
+</main>
+<footer class="footer"><a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">◢</span>DeckBlast <b>Pro</b></a><a href="studio.html?demo=1">在线试做一份演示 ↗</a></footer>
+</body>
+</html>

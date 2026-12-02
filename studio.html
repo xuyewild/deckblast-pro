@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>制作工作台 · DeckBlast Pro</title>
+<link rel="stylesheet" href="assets/studio.css">
+<script defer src="assets/presets.js"></script>
+<script defer src="assets/themes.js"></script>
+<script defer src="assets/engine.js"></script>
+<script defer src="assets/studio.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="DeckBlast Pro 首页"><span class="mark" aria-hidden="true">◢</span><strong>DeckBlast<span> Pro</span></strong></a>
+  <div class="top-right">
+    <span class="saved" id="saved" role="status">读取草稿</span>
+    <button id="import" class="quiet">导入 JSON</button>
+    <button id="save" class="quiet">导出 JSON</button>
+    <button id="pdf" class="quiet">打印 PDF</button>
+    <button id="export" class="primary">导出 HTML <span aria-hidden="true">↗</span></button>
+  </div>
+</header>
+<section class="titlebar">
+  <div><h1>演示工作台</h1><p>选场景、换主题、填写内容，即可把演示带上舞台。</p></div>
+  <span class="demo-chip" id="demo-chip" hidden>试玩版 · 导出含水印</span>
+</section>
+<main class="layout">
+  <aside class="sidebar" aria-label="项目与页面列表">
+    <section class="setup">
+      <h2>项目</h2>
+      <label for="brand">演示名称</label><input id="brand" maxlength="72" placeholder="演示名称">
+      <label for="preset">业务预设</label>
+      <div class="preset-picker"><select id="preset"></select><button id="apply-preset">套用</button></div>
+      <p id="preset-hint"></p>
+    </section>
+    <section class="slide-pane">
+      <header><h2>幻灯片</h2><span id="page-count"></span></header>
+      <ol id="slide-list" aria-label="幻灯片"></ol>
+      <div class="slide-actions">
+        <select id="new-type" aria-label="新页面版式"></select>
+        <button id="add" aria-label="添加幻灯片">＋ 添加</button>
+      </div>
+    </section>
+  </aside>
+  <section class="center" aria-label="预览与主题">
+    <div class="center-head"><h2>实时舞台</h2><span>16:9</span></div>
+    <div class="preview"><iframe id="preview" title="可操作演示预览" sandbox="allow-scripts"></iframe></div>
+    <div class="preview-controls">
+      <span id="live-label">开场封面</span>
+      <div><button id="prev" aria-label="预览上一页">‹</button><output id="position" aria-live="polite"></output><button id="next" aria-label="预览下一页">›</button></div>
+      <button id="play" class="preview-play">独立放映 ↗</button>
+    </div>
+    <section class="theme-section">
+      <header><h2>舞台主题</h2><span id="theme-detail"></span></header>
+      <div class="themes" id="themes"></div>
+    </section>
+  </section>
+  <aside class="inspector" aria-label="当前页编辑">
+    <header><div><p id="slide-kicker"></p><h2 id="slide-heading"></h2></div><div class="page-ops">
+      <button id="up" title="上移" aria-label="上移">↑</button><button id="down" title="下移" aria-label="下移">↓</button><button id="remove" title="删除" aria-label="删除">×</button>
+    </div></header>
+    <form id="editor" autocomplete="off"></form>
+  </aside>
+</main>
+<input id="json-file" type="file" accept=".json,application/json" hidden>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
